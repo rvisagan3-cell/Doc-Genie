@@ -1,0 +1,4 @@
+gradio==4.41.0
+reportlab==4.0.7
+autopep8==2.1.0
+black==24.1.1
